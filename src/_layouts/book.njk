@@ -28,5 +28,9 @@ schema: webpage
     {% include "partials/ehc-status.njk" %}
 
     {{ content | safe }}
+
+    {% if book.buyLink %}
+      <p><small>As an Amazon Associate I earn from qualifying purchases.</small></p>
+    {% endif %}
   </div>
 </article>
