@@ -6,6 +6,7 @@
 {%- set ehc = item.data.book -%}
 {%- if ehc.buyLink -%}
 <p><a class="book-buy" href="{{ ehc.buyLink }}">Buy the Kindle ebook{% if ehc.price %}, {{ ehc.price }}{% endif %}</a></p>
+<p><small>As an Amazon Associate I earn from qualifying purchases.</small></p>
 {%- else -%}
 {#- The home page has no other text link to the book, so the line is one there. -#}
 <p><strong>{% if page.url == '/' %}<a href="/everything-has-changed/">Coming soon as a Kindle ebook</a>{% else %}Coming soon as a Kindle ebook.{% endif %}</strong></p>
