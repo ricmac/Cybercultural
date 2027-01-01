@@ -1,0 +1,84 @@
+/* Book page (see book.njk): one column, with the book's image under the title. */
+.book-image {
+  inline-size: 100%;
+  block-size: auto;
+}
+
+.book-subtitle {
+  font-family: var(--font-display);
+  font-size: var(--size-step-2);
+  line-height: 1.15;
+}
+
+.book .book-subtitle {
+  --flow-space: var(--space-2xs);
+}
+
+.book-buy {
+  display: inline-block;
+  padding: var(--space-2xs) var(--space-s);
+  border-radius: var(--border-radius);
+  background: var(--color-primary);
+  color: var(--color-light-glare);
+  font-weight: 700;
+}
+
+.book-buy:is(:hover, :focus-visible) {
+  background: var(--color-dark);
+  color: var(--color-light-glare);
+}
+
+/* One book on the Books page */
+.prose > .book-entry {
+  margin-block-start: var(--space-l);
+}
+
+.book-entry h2 a {
+  text-decoration: none;
+}
+
+.book-entry a:has(> picture, > img) {
+  display: block;
+}
+
+/* Home page: the new book and the next season, side by side on wide screens */
+.home-promos {
+  display: grid;
+  gap: var(--space-m-l);
+  margin-block-start: var(--space-m-l);
+}
+
+.home-promo {
+  --flow-space: var(--space-xs);
+  padding-block-start: var(--space-s);
+  border-block-start: 4px solid var(--color-primary);
+}
+
+.home-promo a:has(> picture, > img) {
+  display: block;
+}
+
+.home-promo-label {
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.home-season label {
+  display: block;
+  margin-block-end: var(--space-2xs);
+}
+
+/* Cancels the 32ch heading limit so the heading lines up with the cards */
+.home-posts-heading {
+  max-inline-size: none;
+  margin-block: var(--space-m-l) var(--space-s);
+  padding-block-start: var(--space-s);
+  border-block-start: 4px solid var(--color-primary);
+  font-size: var(--size-step-2);
+}
+
+@media (min-width: 60em) {
+  .home-promos {
+    grid-template-columns: 3fr 2fr;
+  }
+}

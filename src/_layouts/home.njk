@@ -9,20 +9,36 @@ layout: base
   <h1 class="sr-only">{{ title }}</h1>
   <div class="wrapper flow prose">
     {{ content | safe }}
+  </div>
+
+  <div class="wrapper home-promos">
+    <section class="home-promo flow" aria-label="New book: Everything Has Changed">
+      <p class="home-promo-label">New book</p>
+      <a href="/everything-has-changed/"><img class="book-image" src="/assets/images/everything-has-changed-promo.jpg" alt="Everything Has Changed book cover, beside the words: A Web 1.0 history by Richard MacManus of Cybercultural.com" loading="eager" sizes="(min-width: 60em) 48rem, 93vw"></a>
+      {% include "partials/ehc-status.njk" %}
+    </section>
+
+    <section class="home-promo home-season flow">
+      <p class="home-promo-label">Next season, starting soon</p>
+      <h2>A web history of AI</h2>
+      <p>AI emerged in large part because of what was built in the Web 1.0 and Web 2.0 eras. It learned from the webpages, blog posts and social content that millions of us put online.</p>
+      <p>In the new season of Cybercultural, I'll tell the story of how the web contributed to the birth of modern AI in the 2010s.</p>
 <form
   action="https://buttondown.email/api/emails/embed-subscribe/ricmac"
   method="post"
   target="popupwindow"
   onsubmit="window.open('https://buttondown.email/ricmac', 'popupwindow')"
   class="embeddable-buttondown-form">
-  <label for="bd-email">Subscribe for free:</label>
+  <label for="bd-email">Subscribe for free to hear when it begins:</label>
   <input type="email" name="email" id="bd-email" placeholder="Your email address" />
   
   <input type="submit" value="Submit" />
 </form>
+    </section>
   </div>
 
-  <ul class="wrapper grid mt-m-l" role="list" data-rows="masonry" data-layout="50-50">
+  <h2 class="wrapper home-posts-heading">Recent Posts</h2>
+  <ul class="wrapper grid" role="list" data-rows="masonry" data-layout="50-50">
     {% set postslist = collections.posts | reverse %}
     {% for post in postslist.slice(0, 8) %}
     <li class="card flow overflow-hidden">
@@ -47,9 +63,9 @@ layout: base
     <p>To explore Cybercultural's archive of internet history articles, you can browse by internet era:</p>
     <ul>
       <li><a href="/preweb/">Pre-web</a> (1960s-80s)</li>
-      <li><a href="/web1/">Dot-com</a> (1990-2003)</li>
+      <li><a href="/web1/">Web 1.0</a> (1990-2003)</li>
       <li><a href="/web20/">Web 2.0</a> (2004-2012)</li>
-      <li><a href="/platforms/">Platforms</a> (2013-2021)</li>
+      <li><a href="/platforms/">Big Data</a> (2013-2021)</li>
       <li><a href="/ai/">AI</a> (2022-current)</li>
     </ul>
     <p>You can also read <a href="/year/">yearly reviews</a> or <a href="/search/">search</a> for a topic of interest.</p>

@@ -33,8 +33,8 @@ const taxonomy = {
       }
     },
     platforms: {
-      label: 'Platforms',
-      about: {name: 'Platform economy', sameAs: ['https://en.wikipedia.org/wiki/Platform_economy']}
+      label: 'Big Data',
+      about: {name: 'Big data', sameAs: ['https://en.wikipedia.org/wiki/Big_data']}
     },
     rww: {
       label: 'RWW',

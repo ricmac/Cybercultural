@@ -1,0 +1,14 @@
+{#- "Coming soon", or a buy button once buyLink is filled in at the top of
+    src/pages/everything-has-changed.md. That one setting feeds the book's own
+    page, the home page and the Books page. -#}
+{%- for item in collections.all -%}
+{%- if item.url == '/everything-has-changed/' -%}
+{%- set ehc = item.data.book -%}
+{%- if ehc.buyLink -%}
+<p><a class="book-buy" href="{{ ehc.buyLink }}">Buy the Kindle ebook{% if ehc.price %}, {{ ehc.price }}{% endif %}</a></p>
+{%- else -%}
+{#- The home page has no other text link to the book, so the line is one there. -#}
+<p><strong>{% if page.url == '/' %}<a href="/everything-has-changed/">Coming soon as a Kindle ebook</a>{% else %}Coming soon as a Kindle ebook.{% endif %}</strong></p>
+{%- endif -%}
+{%- endif -%}
+{%- endfor -%}

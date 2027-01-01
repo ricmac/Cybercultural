@@ -1,0 +1,32 @@
+---
+layout: base
+schema: webpage
+---
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Book",
+    "@id": "{{ meta.url }}{{ page.url }}#book",
+    "name": {{ book.title | toJsonLd | safe }},
+    "alternativeHeadline": {{ book.subtitle | toJsonLd | safe }},
+    "description": {{ description | toJsonLd | safe }},
+    "url": "{{ meta.url }}{{ page.url }}",
+    "image": "{{ meta.url }}{{ book.cover }}",
+    "inLanguage": "en",
+    "bookFormat": "https://schema.org/EBook",
+    "author": {"@id": "{{ meta.author.url }}#person"}
+  }
+</script>
+
+<article class="region book" data-pagefind-body>
+  <div class="wrapper flow prose">
+    <h1>{{ book.title }}</h1>
+    <p class="book-subtitle">{{ book.subtitle }}</p>
+    <p>By <a href="/about/">Richard MacManus</a></p>
+    <img class="book-image" src="{{ book.image }}" alt="{{ book.imageAlt }}" loading="eager" sizes="(min-width: 52em) 48rem, 93vw">
+    {% include "partials/ehc-status.njk" %}
+
+    {{ content | safe }}
+  </div>
+</article>
