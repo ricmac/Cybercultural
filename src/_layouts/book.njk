@@ -29,8 +29,9 @@ schema: webpage
 
     {{ content | safe }}
 
-    {#- On this page only, not by the buy buttons on the home page and Books page. -#}
     {% if book.buyLink %}
+      {% include "partials/ehc-status.njk" %}
+      {#- On this page only, not by the buy buttons on the home page and Books page. #}
       <p><small>As an Amazon Associate I earn from qualifying purchases.</small></p>
     {% endif %}
   </div>
