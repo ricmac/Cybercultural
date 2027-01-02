@@ -95,4 +95,4 @@ The following year, a teenager named Sage Weil automated Howe's idea [using a CG
 
 By the end of 1994, though, with sites like Davis' Cool Site of the Day, Yahoo! (still on a University domain), and now Howe's EUROPa, there were multiple ways to discover new web pages — beyond Mosaic and Netscape's 'What's New' pages. This meant that curation was now a big part of web design; if you were a site author, you had to think about how your site would be discovered, especially as the Web continued to grow and your website became one of many thousands.
 
-In the next post, we'll come to a tipping point in web design: 1995, when the Web is rapidly expanding and the ways to make your website stand out are expanding too.
+In [the next post](/p/1995-web-design/), we'll come to a tipping point in web design: 1995, when the Web is rapidly expanding and the ways to make your website stand out are expanding too.

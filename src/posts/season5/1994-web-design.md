@@ -109,4 +109,4 @@ Paravel deduced that the original page likely used a server-side CGI image map u
 
 Paravel's Dave Rupert later [told Creative Bloq](https://www.creativebloq.com/web-design/how-microsofts-1994-homepage-was-rebuilt-41514640) that "replicating the original Microsoft.com homepage after helping redesign its modern counterpart felt like restoring an old Mustang."
 
-I'll have more online Mustangs to show off in the next post in Cybercultural's history of web design (1993-2012), so stay tuned and [subscribe to be notified](/subscribe/) if you haven't already.
+I'll have more online Mustangs to show off in [the next post](/p/1994-cool-site-of-the-day/), so stay tuned and [subscribe to be notified](/subscribe/) if you haven't already.
